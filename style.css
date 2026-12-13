@@ -357,7 +357,7 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
 }
 /* Puxa apenas o item de Projetos para mais perto do Sobre mim */
 .menu-nav-images > a:nth-child(2) {
-  margin-top: -20px; /* Ajuste para mais ou menos negativo conforme o gosto */
+  margin-top: -50px; /* Ajuste para mais ou menos negativo conforme o gosto */
 }
 .cursor-trail {
   position: fixed;
