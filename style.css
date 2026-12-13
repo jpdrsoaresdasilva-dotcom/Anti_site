@@ -355,11 +355,9 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
   letter-spacing: 2px;
   color: #f0f0f0;
 }
-.menu-nav-images {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px; /* Reduza ou aumente este valor até ficar no ponto certo */
+/* Puxa apenas o item de Projetos para mais perto do Sobre mim */
+.menu-nav-images > a:nth-child(2) {
+  margin-top: -12px; /* Ajuste para mais ou menos negativo conforme o gosto */
 }
 .cursor-trail {
   position: fixed;
