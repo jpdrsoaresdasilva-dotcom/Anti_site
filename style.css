@@ -370,3 +370,18 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
   transition: opacity 6.75s ease-out;
   transform: translate(-50%, -50%);
 }
+/* Capa inicial (index.html) */
+.home-container .logo-img {
+  max-width: 340px; /* Suba ou desça este valor conforme o gosto */
+  max-height: none;
+  width: 100%;
+  height: auto;
+}
+
+/* Topo do menu (menu.html) */
+.menu-logo-box .logo-img-small {
+  max-width: 190px; /* Ajuste para o tamanho que achar equilibrado com os itens abaixo */
+  max-height: none;
+  width: 100%;
+  height: auto;
+}
