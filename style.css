@@ -337,3 +337,32 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
   transition: opacity 15s ease-out;
   transform: translate(-50%, -50%);
 }
+/* Imagens de navegação no menu */
+.menu-nav-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.menu-img-link {
+  display: inline-block;
+  border: none;
+  background: transparent;
+  padding: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-img-link:hover {
+  transform: scale(1.03);
+  opacity: 0.85;
+  background: transparent;
+}
+
+.menu-item-img {
+  display: block;
+  max-width: 240px;
+  max-height: 140px;
+  width: auto;
+  height: auto;
+}
