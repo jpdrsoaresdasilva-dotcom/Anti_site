@@ -338,33 +338,23 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
   transform: translate(-50%, -50%);
 }
 /* Imagens de navegação no menu */
-.menu-nav-images {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-}
-
-.menu-img-link {
-  display: inline-block;
-  border: none;
-  background: transparent;
-  padding: 0;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.menu-img-link:hover {
-  transform: scale(1.03);
-  opacity: 0.85;
-  background: transparent;
-}
-
-.menu-item-img {
+/* Força o tamanho das imagens do menu e evita que outra regra por baixo anule */
+.menu-nav-images .menu-item-img {
   display: block;
-  max-width: 300px;
-  max-height: 200px;
-  width: auto;
+  width: 280px;       /* Largura fixa maior — ajuste este valor se quiser mais ou menos */
+  max-width: none;
+  max-height: none;
   height: auto;
+}
+
+/* Se estiver a usar texto em "Projetos", aumenta aqui também */
+.menu-nav-images .menu-text-link {
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  color: #f0f0f0;
+}
 }
 .cursor-trail {
   position: fixed;
