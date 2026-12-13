@@ -385,3 +385,21 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
   width: 100%;
   height: auto;
 }
+/* Ajuste mobile para permitir rolar o menu com folga */
+@media (max-width: 768px) {
+  body,
+  html,
+  .menu-body {
+    height: auto !important;
+    min-height: 100vh;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+  }
+
+  .menu-container {
+    height: auto !important;
+    min-height: 100vh;
+    padding: 40px 20px;
+    justify-content: center;
+  }
+}
