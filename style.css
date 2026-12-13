@@ -341,7 +341,7 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
 /* Força o tamanho das imagens do menu e evita que outra regra por baixo anule */
 .menu-nav-images .menu-item-img {
   display: block;
-  width: 280px;       /* Largura fixa maior — ajuste este valor se quiser mais ou menos */
+  width: 400px;       /* Largura fixa maior — ajuste este valor se quiser mais ou menos */
   max-width: none;
   max-height: none;
   height: auto;
