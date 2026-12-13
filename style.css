@@ -380,7 +380,7 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
 
 /* Topo do menu (menu.html) */
 .menu-logo-box .logo-img-small {
-  max-width: 190px; /* Ajuste para o tamanho que achar equilibrado com os itens abaixo */
+  max-width: 300px; /* Ajuste para o tamanho que achar equilibrado com os itens abaixo */
   max-height: none;
   width: 100%;
   height: auto;
