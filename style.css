@@ -403,3 +403,40 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
     justify-content: center;
   }
 }
+/* Rastro do cursor em preto para contrastar com o fundo branco */
+.cursor-trail {
+  background-color: #0b0b0b !important;
+}
+/* Versão mobile alinhada à composição vertical de referência */
+@media (max-width: 768px) {
+  body.home-menu-body {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .composition-stage {
+    min-height: 100vh;
+    padding: 44px 20px;
+  }
+
+  .composition-row {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+  }
+
+  .comp-img--anti {
+    width: 170px;
+  }
+
+  .comp-img--camera {
+    width: 185px;
+  }
+
+  .comp-img--face {
+    width: 155px;
+  }
+}
