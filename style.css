@@ -766,3 +766,6 @@ body.home-menu-body {
     width: 620px;
   }
 }
+.cursor-trail {
+  display: none !important;
+}
