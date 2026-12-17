@@ -657,3 +657,112 @@ body.home-menu-body {
     width: 620px;
   }
 }
+/* ===== PÁGINA PRINCIPAL (index.html) - FUNDO BRANCO ===== */
+body.home-menu-body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #ffffff !important;
+  color: #0b0b0b;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+.composition-stage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  box-sizing: border-box;
+}
+
+.composition-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: auto;
+  max-width: none;
+}
+
+.comp-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-decoration: none;
+}
+
+.comp-slot--link {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.comp-slot--link:hover {
+  transform: scale(1.04);
+  opacity: 0.8;
+}
+
+.comp-img {
+  display: block;
+  max-width: none;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.comp-img--anti {
+  width: 760px;
+}
+
+.comp-img--camera {
+  width: 880px;
+}
+
+.comp-img--face {
+  width: 660px;
+}
+
+/* Rastro do cursor em preto para contrastar com o fundo branco */
+.cursor-trail {
+  background-color: #0b0b0b !important;
+  transition: opacity 15s ease-out !important;
+}
+
+/* Versão mobile alinhada à composição vertical */
+@media (max-width: 768px) {
+  body.home-menu-body {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+
+  .composition-stage {
+    min-height: 100vh;
+    padding: 44px 20px;
+  }
+
+  .composition-row {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .comp-img--anti {
+    width: 680px;
+  }
+
+  .comp-img--camera {
+    width: 740px;
+  }
+
+  .comp-img--face {
+    width: 620px;
+  }
+}
