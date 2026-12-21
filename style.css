@@ -877,4 +877,5 @@ body.home-menu-body {
 }
 .comp-img--camera {
   transform: translateX(10px);
+  transform: translateY(60px);
 }
