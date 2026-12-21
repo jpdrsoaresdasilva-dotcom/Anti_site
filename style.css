@@ -872,3 +872,6 @@ body.home-menu-body {
 .comp-img--camera {
   transform: translateY(60px);
 }
+.comp-img--face {
+  transform: translateY(16px);
+}
