@@ -869,3 +869,6 @@ body.home-menu-body {
     max-width: 82vw;
   }
 }
+.comp-img--camera {
+  transform: translateY(28px);
+}
