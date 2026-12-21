@@ -874,4 +874,5 @@ body.home-menu-body {
 }
 .comp-img--face {
   transform: translateY(-40px);
+  transform: translateX(-20px);
 }
