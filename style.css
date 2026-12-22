@@ -338,3 +338,8 @@ body.home-menu-body {
     --offset-y: 0px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
     transform: translate(var(--offset-x), var(--offset-y));
 }
+.comp-img--anti {
+    width: 500px;      /* <-- MEXE AQUI: largura no desktop */
+    max-width: 100%;
+    height: auto;
+}
