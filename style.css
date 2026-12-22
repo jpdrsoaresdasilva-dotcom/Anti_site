@@ -969,4 +969,7 @@ body.home-menu-body {
     max-height: 22dvh;
   }
 }
+.comp-img--camera {
+  max-width: 190px;
+}
 }
