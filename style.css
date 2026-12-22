@@ -301,12 +301,12 @@ body.home-menu-body {
 
 /* --- 2. CÂMARA --- */
 .comp-slot:has(.comp-img--camera) {
-    left: -450px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    left: -550px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
     top: 300px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
 }
 
 .composition-row .comp-img--camera {
-    width: 500px; /* <-- MEXE AQUI: largura da câmara no desktop */
+    width: 430px; /* <-- MEXE AQUI: largura da câmara no desktop */
     max-width: none;
     max-height: none;
 }
