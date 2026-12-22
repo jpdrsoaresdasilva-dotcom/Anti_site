@@ -310,7 +310,6 @@ body.home-menu-body {
     max-width: none;
     max-height: none;
 }
-
 /* --- 3. CARA --- */
 .comp-slot:has(.comp-img--face) {
     left: 0px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
