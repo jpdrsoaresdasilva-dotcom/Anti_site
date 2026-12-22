@@ -290,7 +290,7 @@ body.home-menu-body {
 /* --- 1. SÍMBOLO ANTI (500px fixos + posição preservada) --- */
 .comp-slot:has(.comp-img--anti) {
     left: 100px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
-    top: -200px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
+    top: -210px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
 }
 
 .composition-row .comp-img--anti {
