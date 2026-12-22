@@ -314,4 +314,16 @@ body.home-menu-body {
         max-width: 62vw;
         max-height: 20dvh;
     }
+}.comp-img--anti {
+    width: 240px;      /* <-- MEXE AQUI: largura no desktop */
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .comp-img--anti {
+        width: 200px;      /* <-- MEXE AQUI: largura no telemóvel */
+        max-width: 75vw;   /* <-- Limite máximo relativo à largura do ecrã */
+        max-height: 22dvh; /* <-- Limite máximo relativo à altura do ecrã */
+    }
 }
