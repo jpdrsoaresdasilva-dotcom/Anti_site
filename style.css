@@ -328,13 +328,13 @@ body.home-menu-body {
     }
 }
 .comp-img--anti {
-    width: 400px;      /* <-- MEXE AQUI: largura no desktop */
+    width: 500px;      /* <-- MEXE AQUI: largura no desktop */
     max-width: 100%;
     height: auto;
 }
 /* Posição do símbolo ANTI no desktop */
 .comp-slot:has(.comp-img--anti) {
-    --offset-x: -50px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
+    --offset-x: -100px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
     --offset-y: 0px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
     transform: translate(var(--offset-x), var(--offset-y));
 }
