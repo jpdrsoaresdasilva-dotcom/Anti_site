@@ -334,7 +334,7 @@ body.home-menu-body {
 }
 /* Posição do símbolo ANTI no desktop */
 .comp-slot:has(.comp-img--anti) {
-    --offset-x: -100px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
+    --offset-x: -200px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
     --offset-y: 0px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
     transform: translate(var(--offset-x), var(--offset-y));
 }
