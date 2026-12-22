@@ -220,7 +220,7 @@ h1, h2, h3, h4, p, span, a, .menu-link, .btn-enter, .home-subtitle, .coordinates
     display: none !important;
 }
 
-/* ===== PÁGINA PRINCIPAL (index.html) - LAYOUT DE REFERÊNCIA ===== */
+/* ===== PÁGINA PRINCIPAL (index.html) - DESKTOP ===== */
 html:has(body.home-menu-body),
 body.home-menu-body {
     margin: 0;
@@ -248,105 +248,77 @@ body.home-menu-body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     width: 100%;
-    max-width: 1200px;
-    gap: clamp(24px, 6vw, 96px);
+    max-width: none;
+    gap: 48px; /* <-- MEXE AQUI: distância base entre as 3 imagens no desktop */
 }
 
 .comp-slot {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 1 1 0;
-    min-width: 0;
+    flex: 0 0 auto;
+    position: relative;
     background: transparent;
     border: none;
     padding: 0;
+    overflow: visible;
 }
 
 .comp-slot--link {
     cursor: pointer;
-    transition: transform 0.2s ease, opacity 0.2s ease;
+    transition: opacity 0.2s ease;
 }
 
 .comp-slot--link:hover {
-    transform: scale(1.04);
     opacity: 0.8;
+}
+
+.comp-slot--link:hover .comp-img {
+    transform: scale(1.04);
 }
 
 .comp-img {
     display: block;
-    width: auto;
     height: auto;
     mix-blend-mode: multiply;
-    transform: none;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
 }
 
-.comp-img--anti {
-    max-width: 240px;
-}
-
-.comp-img--camera {
-    max-width: 220px;
-}
-
-.comp-img--face {
-    max-width: 230px;
-}
-
-/* Versão mobile vertical */
-@media (max-width: 768px) {
-    .composition-stage {
-        padding: 32px 24px;
-    }
-
-    .composition-row {
-        flex-direction: column;
-        justify-content: center;
-        gap: 28px;
-    }
-
-    .comp-img--anti,
-    .comp-img--camera,
-    .comp-img--face {
-        width: auto;
-        max-width: 62vw;
-        max-height: 20dvh;
-    }
-}.comp-img--anti {
-    width: 350px;      /* <-- MEXE AQUI: largura no desktop */
-    max-width: 100%;
-    height: auto;
-}
-
-@media (max-width: 768px) {
-    .comp-img--anti {
-        width: 200px;      /* <-- MEXE AQUI: largura no telemóvel */
-        max-width: 75vw;   /* <-- Limite máximo relativo à largura do ecrã */
-        max-height: 22dvh; /* <-- Limite máximo relativo à altura do ecrã */
-    }
-}
-.comp-img--anti {
-    width: 500px;      /* <-- MEXE AQUI: largura no desktop */
-    max-width: 100%;
-    height: auto;
-}
-/* Posição do símbolo ANTI no desktop */
+/* --- 1. SÍMBOLO ANTI (500px fixos + posição preservada) --- */
 .comp-slot:has(.comp-img--anti) {
-    --offset-x: -250px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
-    --offset-y: 0px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
-    transform: translate(var(--offset-x), var(--offset-y));
+    left: -250px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    top: -100px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
 }
-/* Força o tamanho do ANTI no desktop */
+
 .composition-row .comp-img--anti {
-    width: 240px !important;      /* <-- MEXE AQUI: largura no desktop */
+    width: 500px !important; /* <-- MEXE AQUI: largura do ANTI no desktop */
     max-width: none !important;
-    height: auto !important;
+    max-height: none !important;
 }
-/* Posição do símbolo ANTI no desktop */
-.comp-slot:has(.comp-img--anti) {
-    --offset-x: -250px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
-    --offset-y: -100px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
-    transform: translate(var(--offset-x), var(--offset-y));
+
+/* --- 2. CÂMARA --- */
+.comp-slot:has(.comp-img--camera) {
+    left: 0px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    top: 0px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
+}
+
+.composition-row .comp-img--camera {
+    width: 220px; /* <-- MEXE AQUI: largura da câmara no desktop */
+    max-width: none;
+    max-height: none;
+}
+
+/* --- 3. CARA --- */
+.comp-slot:has(.comp-img--face) {
+    left: 0px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    top: 0px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
+}
+
+.composition-row .comp-img--face {
+    width: 230px; /* <-- MEXE AQUI: largura da cara no desktop */
+    max-width: none;
+    max-height: none;
 }
