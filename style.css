@@ -312,7 +312,7 @@ body.home-menu-body {
 }
 /* --- 3. CARA --- */
 .comp-slot:has(.comp-img--face) {
-    left: -200px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    left: -220px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
     top: 0px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
 }
 
