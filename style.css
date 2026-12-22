@@ -294,7 +294,7 @@ body.home-menu-body {
 }
 
 .composition-row .comp-img--anti {
-    width: 500px !important; /* <-- MEXE AQUI: largura do ANTI no desktop */
+    width: 600px !important; /* <-- MEXE AQUI: largura do ANTI no desktop */
     max-width: none !important;
     max-height: none !important;
 }
