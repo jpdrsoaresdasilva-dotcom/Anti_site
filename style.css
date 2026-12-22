@@ -277,23 +277,22 @@ body.home-menu-body {
 
 .comp-img {
     display: block;
-    width: 100%;
+    width: auto;
     height: auto;
     mix-blend-mode: multiply;
     transform: none;
 }
 
 .comp-img--anti {
-    max-width: 260px;
+    max-width: 240px;
 }
 
 .comp-img--camera {
-    width: auto;
-    max-width: 100px;
+    max-width: 220px;
 }
 
 .comp-img--face {
-    max-width: 250px;
+    max-width: 230px;
 }
 
 /* Versão mobile vertical */
@@ -309,15 +308,10 @@ body.home-menu-body {
     }
 
     .comp-img--anti,
+    .comp-img--camera,
     .comp-img--face {
         width: auto;
-        max-width: 65vw;
-        max-height: 22dvh;
-    }
-
-    .comp-img--camera {
-        width: auto;
-        max-width: 36vw;
-        max-height: 14dvh;
+        max-width: 62vw;
+        max-height: 20dvh;
     }
 }
