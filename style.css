@@ -301,7 +301,7 @@ body.home-menu-body {
 
 /* --- 2. CÂMARA --- */
 .comp-slot:has(.comp-img--camera) {
-    left: -340px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
+    left: -320px; /* <-- MEXE AQUI: esquerda (-) / direita (+) */
     top: 190px;  /* <-- MEXE AQUI: cima (-) / baixo (+) */
 }
 
