@@ -340,7 +340,13 @@ body.home-menu-body {
 }
 /* Força o tamanho do ANTI no desktop */
 .composition-row .comp-img--anti {
-    width: 500px !important;      /* <-- MEXE AQUI: largura no desktop */
+    width: 240px !important;      /* <-- MEXE AQUI: largura no desktop */
     max-width: none !important;
     height: auto !important;
+}
+/* Posição do símbolo ANTI no desktop */
+.comp-slot:has(.comp-img--anti) {
+    --offset-x: -250px;    /* <-- MEXE AQUI: esquerda (-) / direita (+) no desktop */
+    --offset-y: -100px;    /* <-- MEXE AQUI: cima (-) / baixo (+) no desktop */
+    transform: translate(var(--offset-x), var(--offset-y));
 }
